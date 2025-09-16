@@ -1,0 +1,1 @@
+# amd-2025-competition
